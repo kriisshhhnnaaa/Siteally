@@ -1,35 +1,36 @@
-![SiteAlly portfolio banner](docs/portfolio/banner.svg)
+![SiteAlly — editorial cover](docs/portfolio/cover.svg)
 
 # SiteAlly
 
 **Digital experiences, built with intention.**
 
-`Next.js / TypeScript / GSAP / Lenis` · `Recovery documentation`
+## Product overview
+SiteAlly was conceived as a digital agency portfolio for presenting web design and development services through an editorial, motion-led experience. The emphasis is on communicating the value of the work before asking a visitor to make contact.
 
-Digital agency portfolio — project by Chaital Srivastava (Krishna).
+## Experience design
+| Area | Intended behaviour |
+|---|---|
+| Home | Clear positioning, restrained hero motion and a direct route to selected work |
+| Services | Explain business websites, animated experiences and ongoing support |
+| Portfolio | Present projects with visual context and meaningful descriptions |
+| Contact | Provide a straightforward enquiry workflow |
 
-## Recovery status
-Original implementation unavailable. This repository begins with recovered project documentation; it is not the original source code.
+## Proposed technical architecture
+Next.js App Router and TypeScript provide the application foundation. GSAP and ScrollTrigger coordinate scroll-linked animation; Lenis handles smooth scrolling. A shared layout should keep navigation and spacing consistent across routes. Motion must remain optional through reduced-motion preferences.
 
-## Technology
-Next.js, TypeScript, GSAP, ScrollTrigger, Lenis
+## Engineering priorities
+- Keep the desktop hero within a consistent content grid.
+- Synchronize scroll and animation lifecycles; clean up listeners on navigation.
+- Prevent layout shifts by reserving image dimensions.
+- Verify keyboard navigation, focus visibility and mobile layouts.
+- Keep contact validation separate from any future delivery integration.
 
-## Scope and next steps
-Responsive service pages, project gallery, animated navigation, contact workflow. Rebuild and test responsive alignment, transitions, accessibility and asset loading.
+## Recovery and verification
+The original application source is unavailable. This repository documents the recovered design and engineering scope, not a runnable release. Earlier project notes identified hero alignment and route-transition issues; their current resolution cannot be verified here.
 
-## Verification
-No new production build or end-to-end test has been completed during recovery.
+## Rebuild acceptance criteria
+A reconstructed application should pass TypeScript checks and a production build, display all project assets, support reduced motion, and allow visitors to navigate every page without console errors. These are proposed checks, not completed tests.
 
-## Visual identity
+---
 
-Editorial monochrome, oversized sans-serif type, generous negative space and restrained motion.
-
-![Conceptual workflow](docs/portfolio/workflow.svg)
-
-![Proposed color palette](docs/portfolio/palette.svg)
-
-See [art direction](docs/portfolio/ART-DIRECTION.md) for the visual rationale. These vector illustrations are concept artwork, not screenshots or evidence of implemented features.
-
-## Portfolio notes
-
-This repository is part of Chaital Srivastava's project portfolio. Existing implementation details above are retained; no new application build or functional test was performed as part of this documentation update.
+Project by Chaital Srivastava. Cover is editorial concept artwork, not an application screenshot.
