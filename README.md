@@ -116,3 +116,7 @@ This repository documents the original SiteAlly design and engineering direction
 ---
 
 Project by Chaital Srivastava.
+
+## Reconstructed reference code
+
+[`reference/projects.ts`](reference/projects.ts) is a newly reconstructed, standalone typescript example illustrating one part of the proposed architecture. It is not recovered original source or a complete application. It has not been independently tested.
